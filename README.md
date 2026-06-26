@@ -156,6 +156,58 @@ docker run -p 8000:8000 -e GEMINI_API_KEY=your_key_here thegreatmahu/queuestorm:
 
 ---
 
+## 🧪 Sample Request & Response
+
+### Sample Request
+```bash
+curl -X POST http://localhost:8000/analyze-ticket \
+  -H "Content-Type: application/json" \
+  -d '{
+    "ticket_id": "TKT-20250626-001",
+    "complaint": "I accidentally sent 5000 taka to the wrong number. I meant to send to 01798765432 but it went to 01712345678.",
+    "language": "en",
+    "channel": "in_app_chat",
+    "user_type": "customer",
+    "campaign_context": "eid_cashback_2025",
+    "transaction_history": [
+      {
+        "transaction_id": "TXN-A001",
+        "timestamp": "2025-06-26T14:30:00Z",
+        "type": "transfer",
+        "amount": 5000,
+        "counterparty": "01712345678",
+        "status": "completed"
+      }
+    ]
+  }'
+```
+
+### Sample Response
+```json
+{
+  "ticket_id": "TKT-20250626-001",
+  "relevant_transaction_id": "TXN-A001",
+  "evidence_verdict": "consistent",
+  "case_type": "wrong_transfer",
+  "severity": "high",
+  "department": "dispute_resolution",
+  "agent_summary": "Customer reports sending money to an incorrect recipient. Transaction verification and dispute resolution required.",
+  "recommended_next_action": "Cross-verify the transaction in the core banking ledger, confirm recipient details, and initiate dispute resolution workflow if the wrong transfer is confirmed.",
+  "customer_reply": "Thank you for reaching out to us. We have received your concern and our dedicated team is currently reviewing your case with full attention. We will ensure appropriate action is taken in accordance with our platform's policies and procedures. For any updates, please check your notification inbox or reach out through our official support channels. We appreciate your patience and understanding.",
+  "human_review_required": true,
+  "confidence": 0.85,
+  "reason_codes": [
+    "case_type_wrong_transfer",
+    "evidence_consistent",
+    "severity_high"
+  ]
+}
+```
+
+> Full 7-case output available in [`sample_output.json`](./sample_output.json).
+
+---
+
 ## 📡 API Reference
 
 ### `GET /health`
