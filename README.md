@@ -108,8 +108,8 @@
 
 ```bash
 # Clone the repo
-git clone https://github.com/TheGreatMahu/queuestorm-investigator.git
-cd queuestorm-investigator
+git clone https://github.com/TheGreatMahu/Sust_Hackathon.git
+cd Sust_Hackathon
 
 # Set up environment
 cp .env.example .env
