@@ -108,7 +108,7 @@
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/queuestorm-investigator.git
+git clone https://github.com/TheGreatMahu/queuestorm-investigator.git
 cd queuestorm-investigator
 
 # Set up environment
@@ -150,8 +150,8 @@ docker-compose up --build
 ### Docker Pull (Pre-built)
 
 ```bash
-docker pull YOUR_DOCKERHUB_USERNAME/queuestorm:latest
-docker run -p 8000:8000 -e GEMINI_API_KEY=your_key_here YOUR_DOCKERHUB_USERNAME/queuestorm:latest
+docker pull thegreatmahu/queuestorm:latest
+docker run -p 8000:8000 -e GEMINI_API_KEY=your_key_here thegreatmahu/queuestorm:latest
 ```
 
 ---
