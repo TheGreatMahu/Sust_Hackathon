@@ -1,0 +1,130 @@
+[
+  {
+    "ticket_id": "TKT-20250626-001",
+    "relevant_transaction_id": "TXN-A001",
+    "evidence_verdict": "consistent",
+    "case_type": "wrong_transfer",
+    "severity": "high",
+    "department": "dispute_resolution",
+    "agent_summary": "Customer reports sending money to an incorrect recipient. Transaction verification and dispute resolution required.",
+    "recommended_next_action": "Cross-verify the transaction in the core banking ledger, confirm recipient details, and initiate dispute resolution workflow if the wrong transfer is confirmed.",
+    "customer_reply": "Thank you for reaching out to us. We have received your concern and our dedicated team is currently reviewing your case with full attention. We will ensure appropriate action is taken in accordance with our platform's policies and procedures. For any updates, please check your notification inbox or reach out through our official support channels. We appreciate your patience and understanding.",
+    "human_review_required": true,
+    "confidence": 0.85,
+    "reason_codes": [
+      "case_type_wrong_transfer",
+      "evidence_consistent",
+      "severity_high"
+    ]
+  },
+  {
+    "ticket_id": "TKT-20250626-002",
+    "relevant_transaction_id": "TXN-B001",
+    "evidence_verdict": "consistent",
+    "case_type": "payment_failed",
+    "severity": "medium",
+    "department": "payments_ops",
+    "agent_summary": "Customer reports a failed payment with potential balance deduction. Transaction status verification needed in core system.",
+    "recommended_next_action": "Check the transaction status in the payment gateway logs. If balance was deducted but payment failed, flag for automatic reversal processing.",
+    "customer_reply": "Thank you for reaching out to us. We have received your concern and our dedicated team is currently reviewing your case with full attention. We will ensure appropriate action is taken in accordance with our platform's policies and procedures. For any updates, please check your notification inbox or reach out through our official support channels. We appreciate your patience and understanding.",
+    "human_review_required": true,
+    "confidence": 0.85,
+    "reason_codes": [
+      "case_type_payment_failed",
+      "evidence_consistent",
+      "severity_medium"
+    ]
+  },
+  {
+    "ticket_id": "TKT-20250626-003",
+    "relevant_transaction_id": "TXN-C001",
+    "evidence_verdict": "consistent",
+    "case_type": "duplicate_payment",
+    "severity": "high",
+    "department": "payments_ops",
+    "agent_summary": "Customer reports being charged multiple times for what appears to be the same transaction. Duplicate detection review required.",
+    "recommended_next_action": "Query the transaction database for duplicate entries matching the same amount, counterparty, and time window. Flag confirmed duplicates for reversal.",
+    "customer_reply": "Thank you for reaching out to us. We have received your concern and our dedicated team is currently reviewing your case with full attention. We will ensure appropriate action is taken in accordance with our platform's policies and procedures. For any updates, please check your notification inbox or reach out through our official support channels. We appreciate your patience and understanding.",
+    "human_review_required": true,
+    "confidence": 0.85,
+    "reason_codes": [
+      "case_type_duplicate_payment",
+      "evidence_consistent",
+      "severity_high"
+    ]
+  },
+  {
+    "ticket_id": "TKT-20250626-004",
+    "relevant_transaction_id": null,
+    "evidence_verdict": "insufficient_data",
+    "case_type": "phishing_or_social_engineering",
+    "severity": "critical",
+    "department": "fraud_risk",
+    "agent_summary": "Customer reports receiving suspicious communication attempting to extract sensitive credentials. Fraud investigation required.",
+    "recommended_next_action": "Flag the reported phone number or link in the fraud monitoring system. Check the customer's account for unauthorized access and enable enhanced security monitoring.",
+    "customer_reply": "Thank you for reaching out to us. We have received your concern and our dedicated team is currently reviewing your case with full attention. We will ensure appropriate action is taken in accordance with our platform's policies and procedures. For any updates, please check your notification inbox or reach out through our official support channels. We appreciate your patience and understanding.",
+    "human_review_required": true,
+    "confidence": 0.35,
+    "reason_codes": [
+      "case_type_phishing_or_social_engineering",
+      "evidence_insufficient_data",
+      "severity_critical",
+      "no_transaction_history",
+      "suspicious_activity_detected"
+    ]
+  },
+  {
+    "ticket_id": "TKT-20250626-005",
+    "relevant_transaction_id": "TXN-E001",
+    "evidence_verdict": "consistent",
+    "case_type": "merchant_settlement_delay",
+    "severity": "medium",
+    "department": "merchant_operations",
+    "agent_summary": "Merchant reports delayed settlement of funds. Settlement pipeline status check required.",
+    "recommended_next_action": "Check the settlement batch pipeline for pending or stuck entries. Verify the merchant's settlement schedule and escalate to the payments operations team.",
+    "customer_reply": "Thank you for reaching out to us. We have received your concern and our dedicated team is currently reviewing your case with full attention. We will ensure appropriate action is taken in accordance with our platform's policies and procedures. For any updates, please check your notification inbox or reach out through our official support channels. We appreciate your patience and understanding.",
+    "human_review_required": true,
+    "confidence": 0.85,
+    "reason_codes": [
+      "case_type_merchant_settlement_delay",
+      "evidence_consistent",
+      "severity_medium"
+    ]
+  },
+  {
+    "ticket_id": "TKT-20250626-006",
+    "relevant_transaction_id": "TXN-F001",
+    "evidence_verdict": "consistent",
+    "case_type": "agent_cash_in_issue",
+    "severity": "medium",
+    "department": "agent_operations",
+    "agent_summary": "Customer reports cash-in via agent not reflecting in their balance. Agent transaction log verification needed.",
+    "recommended_next_action": "Pull the agent's transaction log for the reported time window, verify cash-in confirmation status, and cross-reference with the customer's balance ledger.",
+    "customer_reply": "Thank you for reaching out to us. We have received your concern and our dedicated team is currently reviewing your case with full attention. We will ensure appropriate action is taken in accordance with our platform's policies and procedures. For any updates, please check your notification inbox or reach out through our official support channels. We appreciate your patience and understanding.",
+    "human_review_required": true,
+    "confidence": 0.85,
+    "reason_codes": [
+      "case_type_agent_cash_in_issue",
+      "evidence_consistent",
+      "severity_medium"
+    ]
+  },
+  {
+    "ticket_id": "TKT-20250626-007",
+    "relevant_transaction_id": "TXN-G001",
+    "evidence_verdict": "insufficient_data",
+    "case_type": "other",
+    "severity": "high",
+    "department": "customer_support",
+    "agent_summary": "Customer has raised a general support inquiry. Manual review and categorization required.",
+    "recommended_next_action": "Review the complaint details manually, categorize the issue appropriately, and assign to the relevant department for further action.",
+    "customer_reply": "Thank you for reaching out to us. We have received your concern and our dedicated team is currently reviewing your case with full attention. We will ensure appropriate action is taken in accordance with our platform's policies and procedures. For any updates, please check your notification inbox or reach out through our official support channels. We appreciate your patience and understanding.",
+    "human_review_required": true,
+    "confidence": 0.4,
+    "reason_codes": [
+      "case_type_other",
+      "evidence_insufficient_data",
+      "severity_high"
+    ]
+  }
+]
